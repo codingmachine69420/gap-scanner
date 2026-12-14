@@ -1,0 +1,78 @@
+{
+ "as_of": "2026-12-14T09:32:30.000145-05:00",
+ "session_date": "2026-12-14",
+ "prior_session_date": "2026-12-11",
+ "universe_size": 944,
+ "symbols_with_bars": 911,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache:nasdaq_screener",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [],
+ "or_window": "09:30-09:32 ET (fast capture)",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open"
+ },
+ "movers": [
+  {
+   "ticker": "BMY",
+   "name": "Bristol-Myers Squibb Company Common Stock",
+   "exchange": null,
+   "sector": "Health Care",
+   "market_cap": 124699456120.0,
+   "prior_close": 59.91,
+   "premkt_last": 55.8,
+   "premkt_move": -0.0686,
+   "premkt_bar_count": 1,
+   "open_930": 55.375,
+   "or_close": 54.38,
+   "gap_pct": -0.0757,
+   "or_move": -0.01797,
+   "or_range_pct": 0.01932,
+   "or_high": 55.375,
+   "or_low": 54.305,
+   "volume_or": 68259,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "KEP",
+   "name": "Korea Electric Power Corporation Common Stock",
+   "exchange": null,
+   "sector": "Utilities",
+   "market_cap": 12794344055.0,
+   "prior_close": 9.98,
+   "premkt_last": null,
+   "premkt_move": null,
+   "premkt_bar_count": 0,
+   "open_930": 10.62,
+   "or_close": 10.61,
+   "gap_pct": 0.06413,
+   "or_move": -0.00094,
+   "or_range_pct": 0.00094,
+   "or_high": 10.62,
+   "or_low": 10.61,
+   "volume_or": 761,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ]
+}
