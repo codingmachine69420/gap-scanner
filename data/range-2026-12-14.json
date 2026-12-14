@@ -1,0 +1,96 @@
+{
+ "as_of": "2026-12-14T10:02:00.000191-05:00",
+ "session_date": "2026-12-14",
+ "prior_session_date": "2026-12-11",
+ "universe_size": 944,
+ "symbols_with_bars": 911,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache:nasdaq_screener",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [],
+ "or_window": "09:30-10:00 ET",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open",
+  "early": "09:30 \u2192 09:45 ET",
+  "late": "09:45 \u2192 10:00 ET",
+  "reversal": "09:32 \u2192 10:00 ET"
+ },
+ "movers": [
+  {
+   "ticker": "BMY",
+   "name": "Bristol-Myers Squibb Company Common Stock",
+   "exchange": null,
+   "sector": "Health Care",
+   "market_cap": 124699456120.0,
+   "prior_close": 59.91,
+   "premkt_last": 55.8,
+   "premkt_move": -0.0686,
+   "premkt_bar_count": 1,
+   "open_930": 55.375,
+   "or_close": 54.725,
+   "gap_pct": -0.0757,
+   "or_move": -0.01174,
+   "or_range_pct": 0.0344,
+   "or_high": 55.375,
+   "or_low": 53.47,
+   "volume_or": 471561,
+   "price_0932": 54.25,
+   "move_since_alert": 0.00876,
+   "price_0945": 55.055,
+   "move_early": -0.00578,
+   "move_late": -0.00599,
+   "reversal_basis": "since_alert",
+   "reversal": false,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "KEP",
+   "name": "Korea Electric Power Corporation Common Stock",
+   "exchange": null,
+   "sector": "Utilities",
+   "market_cap": 12794344055.0,
+   "prior_close": 9.98,
+   "premkt_last": null,
+   "premkt_move": null,
+   "premkt_bar_count": 0,
+   "open_930": 10.62,
+   "or_close": 10.66,
+   "gap_pct": 0.06413,
+   "or_move": 0.00377,
+   "or_range_pct": 0.00659,
+   "or_high": 10.67,
+   "or_low": 10.6,
+   "volume_or": 11926,
+   "price_0932": 10.61,
+   "move_since_alert": 0.00471,
+   "price_0945": 10.63,
+   "move_early": 0.00094,
+   "move_late": 0.00282,
+   "reversal_basis": "since_alert",
+   "reversal": false,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ],
+ "reversal_threshold": 0.02
+}
