@@ -1,0 +1,51 @@
+{
+ "as_of": "2026-12-15T09:32:30.000132-05:00",
+ "session_date": "2026-12-15",
+ "prior_session_date": "2026-12-14",
+ "universe_size": 944,
+ "symbols_with_bars": 912,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache:nasdaq_screener",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [],
+ "or_window": "09:30-09:32 ET (fast capture)",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open"
+ },
+ "movers": [
+  {
+   "ticker": "NET",
+   "name": "Cloudflare Inc. Class A Common Stock",
+   "exchange": null,
+   "sector": "Technology",
+   "market_cap": 118527486574.0,
+   "prior_close": 311.55,
+   "premkt_last": 327.68,
+   "premkt_move": 0.05177,
+   "premkt_bar_count": 1,
+   "open_930": 330.03,
+   "or_close": 322.465,
+   "gap_pct": 0.05932,
+   "or_move": -0.02292,
+   "or_range_pct": 0.02776,
+   "or_high": 330.03,
+   "or_low": 320.87,
+   "volume_or": 8756,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ]
+}
