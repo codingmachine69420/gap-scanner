@@ -1,0 +1,81 @@
+{
+ "as_of": "2026-12-21T09:32:30.000207-05:00",
+ "session_date": "2026-12-21",
+ "prior_session_date": "2026-12-18",
+ "universe_size": 944,
+ "symbols_with_bars": 912,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache_stale",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [
+  "Earnings calendar unavailable for 2026-12-21: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)",
+  "Earnings calendar unavailable for 2026-12-18: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)"
+ ],
+ "or_window": "09:30-09:32 ET (fast capture)",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open"
+ },
+ "movers": [
+  {
+   "ticker": "PS",
+   "name": "Pershing Square Inc. Common Stock",
+   "exchange": null,
+   "sector": "Finance",
+   "market_cap": 12592000000.0,
+   "prior_close": 34.67,
+   "premkt_last": null,
+   "premkt_move": null,
+   "premkt_bar_count": 0,
+   "open_930": 36.87,
+   "or_close": 36.87,
+   "gap_pct": 0.06346,
+   "or_move": 0.0,
+   "or_range_pct": 0.0,
+   "or_high": 36.87,
+   "or_low": 36.87,
+   "volume_or": 167,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "TECK",
+   "name": "Teck Resources Ltd Ordinary Shares",
+   "exchange": null,
+   "sector": "Industrials",
+   "market_cap": 26273410000.0,
+   "prior_close": 52.72,
+   "premkt_last": 49.89,
+   "premkt_move": -0.05368,
+   "premkt_bar_count": 4,
+   "open_930": 50.06,
+   "or_close": 50.45,
+   "gap_pct": -0.05046,
+   "or_move": 0.00779,
+   "or_range_pct": 0.01099,
+   "or_high": 50.51,
+   "or_low": 49.96,
+   "volume_or": 3006,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ]
+}

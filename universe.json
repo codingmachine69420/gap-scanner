@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-11T10:20:31.390222+00:00",
- "source": "nasdaq_screener",
+ "built_at": "2026-12-21T09:07:49.138382+00:00",
+ "source": "cache_stale",
  "count": 944,
  "universe": [
   {
