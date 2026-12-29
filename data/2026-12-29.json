@@ -1,0 +1,81 @@
+{
+ "as_of": "2026-12-29T09:32:30.000159-05:00",
+ "session_date": "2026-12-29",
+ "prior_session_date": "2026-12-28",
+ "universe_size": 944,
+ "symbols_with_bars": 907,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache:cache_stale",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [
+  "Earnings calendar unavailable for 2026-12-29: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)",
+  "Earnings calendar unavailable for 2026-12-28: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)"
+ ],
+ "or_window": "09:30-09:32 ET (fast capture)",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open"
+ },
+ "movers": [
+  {
+   "ticker": "IONQ",
+   "name": "IonQ Inc. Common Stock",
+   "exchange": null,
+   "sector": "Technology",
+   "market_cap": 13888771289.0,
+   "prior_close": 29.55,
+   "premkt_last": 32.21,
+   "premkt_move": 0.09002,
+   "premkt_bar_count": 5,
+   "open_930": 31.91,
+   "or_close": 32.99,
+   "gap_pct": 0.07986,
+   "or_move": 0.03385,
+   "or_range_pct": 0.05249,
+   "or_high": 33.585,
+   "or_low": 31.91,
+   "volume_or": 62874,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "METAM",
+   "name": "Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
+   "exchange": null,
+   "sector": "Technology",
+   "market_cap": 132771170681.0,
+   "prior_close": 57.14,
+   "premkt_last": null,
+   "premkt_move": null,
+   "premkt_bar_count": 0,
+   "open_930": 53.99,
+   "or_close": 56.37,
+   "gap_pct": -0.05513,
+   "or_move": 0.04408,
+   "or_range_pct": 0.04408,
+   "or_high": 56.37,
+   "or_low": 53.99,
+   "volume_or": 1222,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ]
+}
