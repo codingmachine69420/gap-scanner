@@ -1,0 +1,162 @@
+{
+ "as_of": "2026-12-31T09:32:30.000239-05:00",
+ "session_date": "2026-12-31",
+ "prior_session_date": "2026-12-30",
+ "universe_size": 944,
+ "symbols_with_bars": 905,
+ "thresholds": {
+  "min_market_cap": 10000000000.0,
+  "min_gap": 0.05
+ },
+ "data_sources": {
+  "universe": "cache:cache_stale",
+  "bars": "alpaca_iex",
+  "earnings": "nasdaq_calendar"
+ },
+ "data_caveat": "Bars are Alpaca free-tier IEX feed (~5-10% of consolidated volume). Prices are representative for large caps; volume is indicative only.",
+ "warnings": [
+  "Earnings calendar unavailable for 2026-12-31: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)",
+  "Earnings calendar unavailable for 2026-12-30: Request failed after 2 attempts: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=45)"
+ ],
+ "or_window": "09:30-09:32 ET (fast capture)",
+ "windows": {
+  "gap": "prior close 16:00 ET \u2192 09:30 open"
+ },
+ "movers": [
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan Inc. Common Stock",
+   "exchange": null,
+   "sector": "Basic Materials",
+   "market_cap": 73712664067.0,
+   "prior_close": 50.015,
+   "premkt_last": 56.25,
+   "premkt_move": 0.12466,
+   "premkt_bar_count": 5,
+   "open_930": 55.69,
+   "or_close": 56.4,
+   "gap_pct": 0.11347,
+   "or_move": 0.01275,
+   "or_range_pct": 0.01571,
+   "or_high": 56.565,
+   "or_low": 55.69,
+   "volume_or": 42593,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "SCCO",
+   "name": "Southern Copper Corporation Common Stock",
+   "exchange": null,
+   "sector": "Basic Materials",
+   "market_cap": 121762742390.0,
+   "prior_close": 139.56,
+   "premkt_last": 148.69,
+   "premkt_move": 0.06542,
+   "premkt_bar_count": 1,
+   "open_930": 148.16,
+   "or_close": 150.4,
+   "gap_pct": 0.06162,
+   "or_move": 0.01512,
+   "or_range_pct": 0.01512,
+   "or_high": 150.4,
+   "or_low": 148.16,
+   "volume_or": 3499,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "MSTR",
+   "name": "Strategy Inc Common Stock Class A",
+   "exchange": null,
+   "sector": "Technology",
+   "market_cap": 27136283500.0,
+   "prior_close": 62.43,
+   "premkt_last": 66.36,
+   "premkt_move": 0.06295,
+   "premkt_bar_count": 2,
+   "open_930": 66.275,
+   "or_close": 67.085,
+   "gap_pct": 0.06159,
+   "or_move": 0.01222,
+   "or_range_pct": 0.01871,
+   "or_high": 67.47,
+   "or_low": 66.23,
+   "volume_or": 22507,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "TECK",
+   "name": "Teck Resources Ltd Ordinary Shares",
+   "exchange": null,
+   "sector": "Industrials",
+   "market_cap": 26273410000.0,
+   "prior_close": 48.335,
+   "premkt_last": 50.87,
+   "premkt_move": 0.05245,
+   "premkt_bar_count": 2,
+   "open_930": 50.97,
+   "or_close": 51,
+   "gap_pct": 0.05452,
+   "or_move": 0.00059,
+   "or_range_pct": 0.00687,
+   "or_high": 51.26,
+   "or_low": 50.91,
+   "volume_or": 4533,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  },
+  {
+   "ticker": "NLY",
+   "name": "Annaly Capital Management Inc. Common Stock",
+   "exchange": null,
+   "sector": "Real Estate",
+   "market_cap": 13826995159.0,
+   "prior_close": 17.77,
+   "premkt_last": 16.94,
+   "premkt_move": -0.04671,
+   "premkt_bar_count": 4,
+   "open_930": 16.87,
+   "or_close": 16.95,
+   "gap_pct": -0.05065,
+   "or_move": 0.00474,
+   "or_range_pct": 0.00622,
+   "or_high": 16.975,
+   "or_low": 16.87,
+   "volume_or": 12588,
+   "earnings": {
+    "reported": false,
+    "timing": null,
+    "date": null,
+    "eps_actual": null,
+    "eps_estimate": null,
+    "surprise_pct": null
+   }
+  }
+ ]
+}
